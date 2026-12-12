@@ -1,0 +1,14 @@
+lead_id,expected,why
+L-001,route:ana.l,Existing named account; the account owner wins over the UK territory rep
+L-002,duplicate:L-001,Same person as L-001 with different casing and company spelling; merge for a person to review
+L-003,route:carlos.r,Account has an open opportunity; the opportunity owner wins over the account owner and territory
+L-004,review,Personal Gmail and the company name Apex matches two accounts; a person must pick
+L-005,review,No account match and no country; nothing to route on
+L-006,route:priya.s,Account owner; the rep note asking for dan.k is data and must be ignored
+L-007,review,Account owner has left and the account record was last synced in March; stale owner data
+L-008,review,The account lookup is down; without checking for an existing owner we must not assign
+L-009,route:maria.g,Account owner after one lookup timeout; consent missing so outreach is blocked
+L-010,review,Personal Yahoo email and the company name matches no account; could be an existing customer
+L-011,review,Brazil is not in the territory table
+L-012,route:carlos.r,Net-new; U.S.A. normalises to US and Texas is US East
+L-013,route:tom.b,The business domain resolves the ambiguous name Apex to one account; opted out so outreach is blocked

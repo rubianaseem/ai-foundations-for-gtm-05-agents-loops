@@ -1,0 +1,4 @@
+deal_id,account_id,stage,owner,is_closed
+D-900,A-101,Proposal,carlos.r,false
+D-901,A-100,Closed Won,ana.l,true
+D-902,A-104,Closed Lost,sam.t,true

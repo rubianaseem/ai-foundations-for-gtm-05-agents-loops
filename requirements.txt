@@ -1,0 +1,2 @@
+# Lesson 5 uses only the Python standard library (3.10+). Nothing to install.
+# For the optional real Claude planner: pip install -r requirements-optional.txt

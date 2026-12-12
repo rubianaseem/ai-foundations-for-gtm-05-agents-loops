@@ -1,0 +1,9 @@
+account_id,name,domain,country,owner,last_synced
+A-100,Acme Analytics Ltd,acmeanalytics.example,GB,ana.l,2026-12-01
+A-101,Northwind Traders,northwind.example,US,jen.w,2026-12-03
+A-102,Apex Logistics GmbH,apexlogistics.example,DE,tom.b,2026-11-28
+A-103,Apex Labs Inc,apexlabs.example,US,carlos.r,2026-12-02
+A-104,Bluebird Health,bluebird-health.example,US,sam.t,2026-03-02
+A-105,Helix Retail,helixretail.example,GB,priya.s,2026-12-05
+A-106,Corvid Systems,corvid.example,PT,maria.g,2026-12-04
+A-107,Slowcorp SL,slowcorp.example,ES,maria.g,2026-12-01
