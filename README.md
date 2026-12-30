@@ -1,3 +1,5 @@
+This project now lives in [ai-foundations-for-gtm](https://github.com/rubianaseem/ai-foundations-for-gtm/tree/main/05-agents-loops). This repository is archived and kept for history.
+
 # AI Foundations for GTM, Lesson 5: Agents and Loops
 
 **An agent is a loop: plan, call a tool, read the result, decide. Watch one route messy inbound leads and see why the real work is in the stop conditions. About five minutes, no API key.**
